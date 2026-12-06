@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>攀岩相机 · 记录攀岩的一切 | ClimbCam</title>
+  <meta name="description" content="攀岩相机让 iPhone 变成一台懂攀岩的智能运镜相机与攀爬手账。无需云台与跟拍，固定三脚架自动跟拍、攀爬手账与岩馆足迹一站完成。" />
+  <link rel="icon" type="image/png" href="/assets/logo.png" />
+  <link rel="apple-touch-icon" href="/assets/logo.png" />
+  <link rel="stylesheet" href="/assets/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="nav">
+      <a class="brand" href="/">
+        <img src="/assets/logo.png" alt="攀岩相机 Logo" />
+        <span data-lang="zh">攀岩相机</span>
+        <span data-lang="en">ClimbCam</span>
+      </a>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a href="/" class="active"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a>
+          <a href="/privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy</span></a>
+          <a href="/support/"><span data-lang="zh">技术支持</span><span data-lang="en">Support</span></a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn" id="btn-zh" onclick="setLang('zh-CN')">中文</button>
+          <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img class="hero-logo" src="/assets/logo.png" alt="攀岩相机" />
+        <div data-lang="zh">
+          <div class="badge">iPhone 智能攀岩摄影机</div>
+          <h1>记录攀岩的一切</h1>
+          <p class="subtitle">无需机械云台，无需摄影师跟拍。架好三脚架，自动识别起攀与智能平滑运镜，搭配专属攀爬手账与岩馆足迹，你只需要专心起攀。</p>
+          <div class="cta-row">
+            <a class="btn-primary" href="https://apps.apple.com/app/id6798767414" target="_blank" rel="noopener">前往 App Store 下载</a>
+            <a class="btn-secondary" href="/privacy/">查看隐私政策</a>
+          </div>
+        </div>
+        <div data-lang="en">
+          <div class="badge">AI Smart Climbing Camera for iPhone</div>
+          <h1>Capture Everything You Climb</h1>
+          <p class="subtitle">No gimbal. No camera operator. Set your iPhone on a tripod and ClimbCam tracks every move smoothly on-device, with a built-in climbing logbook and gym footprint tracker.</p>
+          <div class="cta-row">
+            <a class="btn-primary" href="https://apps.apple.com/app/id6798767414" target="_blank" rel="noopener">Download on App Store</a>
+            <a class="btn-secondary" href="/privacy/">Privacy Policy</a>
+          </div>
+        </div>
+      </section>
+
+      <div data-lang="zh">
+        <div class="grid">
+          <div class="card">
+            <h3>端侧智能跟拍</h3>
+            <p>抱石与难度先锋双模式，全程在 iPhone 本地实时识别人体骨骼与动作轨迹，平滑推拉构图，画面不上传服务器。</p>
+          </div>
+          <div class="card">
+            <h3>非破坏性剪辑与导出</h3>
+            <p>原片与姿态轨迹无损保留，随时切换 5 种运镜风格、叠加线路等级、岩馆与心率水印，Metal 硬件加速高清导出。</p>
+          </div>
+          <div class="card">
+            <h3>攀爬手账与热力足迹</h3>
+            <p>自动沉淀完攀金字塔、日/周/月/年热力图与岩馆争夺战榜单，一键生成 9:16 高清战报与透明贴纸。</p>
+          </div>
+        </div>
+      </div>
+
+      <div data-lang="en">
+        <div class="grid">
+          <div class="card">
+            <h3>On-Device Auto Framing</h3>
+            <p>Dedicated Bouldering and Lead modes powered by on-device body pose tracking and smooth cinematic framing — your videos stay 100% on your iPhone.</p>
+          </div>
+          <div class="card">
+            <h3>Non-Destructive Editing</h3>
+            <p>Keep full-FOV source footage intact, switch cinematic camera styles anytime, overlay grade, gym &amp; heart rate watermarks, and export with Metal acceleration.</p>
+          </div>
+          <div class="card">
+            <h3>Logbook &amp; Heatmaps</h3>
+            <p>Track send pyramids, daily/weekly/monthly/yearly climbing heatmaps, and gym leaderboards, with one-tap 9:16 posters and transparent PNG stickers.</p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div>© 2026 <span data-lang="zh">攀岩相机</span><span data-lang="en">ClimbCam</span> · climbcam.top</div>
+      <div class="footer-links">
+        <a href="/privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>
+        <a href="/support/"><span data-lang="zh">技术支持</span><span data-lang="en">Support</span></a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener"><span data-lang="zh">使用条款 (EULA)</span><span data-lang="en">Terms (EULA)</span></a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var target = lang.toLowerCase().startsWith('zh') ? 'zh-CN' : 'en';
+      document.documentElement.lang = target;
+      document.getElementById('btn-zh').classList.toggle('active', target === 'zh-CN');
+      document.getElementById('btn-en').classList.toggle('active', target === 'en');
+      try { localStorage.setItem('climbcam_lang', target); } catch (e) {}
+    }
+    (function initLang() {
+      var saved = null;
+      try { saved = localStorage.getItem('climbcam_lang'); } catch (e) {}
+      var browser = (navigator.language || 'zh-CN');
+      setLang(saved || (browser.toLowerCase().startsWith('zh') ? 'zh-CN' : 'en'));
+    })();
+  </script>
+</body>
+</html>
