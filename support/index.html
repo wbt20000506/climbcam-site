@@ -2,101 +2,286 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
   <title>技术支持 · 攀岩相机 | ClimbCam Support</title>
-  <meta name="description" content="攀岩相机 (ClimbCam) 常见问题与技术支持联系入口。" />
+  <meta name="description" content="攀岩相机 (ClimbCam) 使用指南、常见问题解答与开发者技术支持。" />
   <link rel="icon" type="image/png" href="/assets/logo.png" />
   <link rel="apple-touch-icon" href="/assets/logo.png" />
   <link rel="stylesheet" href="/assets/style.css" />
 </head>
 <body>
-  <div class="container">
-    <header class="nav">
+  <header class="site-header">
+    <div class="header-inner">
       <a class="brand" href="/">
-        <img src="/assets/logo.png" alt="攀岩相机 Logo" />
+        <img src="/assets/logo.png" alt="攀岩相机" />
         <span data-lang="zh">攀岩相机</span>
         <span data-lang="en">ClimbCam</span>
       </a>
-      <div class="nav-right">
-        <nav class="nav-links">
-          <a href="/"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a>
-          <a href="/privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy</span></a>
+      <div class="header-actions">
+        <nav class="desktop-nav" aria-label="Primary">
+          <a href="/"><span data-lang="zh">概览</span><span data-lang="en">Overview</span></a>
           <a href="/support/" class="active"><span data-lang="zh">技术支持</span><span data-lang="en">Support</span></a>
+          <a href="/privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy</span></a>
         </nav>
-        <div class="lang-switch" role="group" aria-label="Language">
+        <div class="lang-toggle" role="group" aria-label="Language">
           <button class="lang-btn" id="btn-zh" onclick="setLang('zh-CN')">中文</button>
           <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
         </div>
       </div>
-    </header>
+    </div>
+    <nav class="mobile-subnav" aria-label="Mobile navigation">
+      <a href="/"><span data-lang="zh">概览</span><span data-lang="en">Overview</span></a>
+      <a href="/support/" class="active"><span data-lang="zh">技术支持</span><span data-lang="en">Support</span></a>
+      <a href="/privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy</span></a>
+    </nav>
+  </header>
 
-    <main>
-      <article data-lang="zh">
-        <div class="doc-header">
-          <div class="badge">帮助与反馈</div>
-          <h1>攀岩相机 技术支持</h1>
-          <p class="doc-meta">使用过程中遇到任何问题或功能建议，欢迎随时联系我们。</p>
+  <main class="page">
+    <!-- ===== 中文版 ===== -->
+    <article data-lang="zh">
+      <div class="eyebrow"><span class="eyebrow-dot"></span>帮助中心</div>
+      <h1 class="hero-title">需要什么帮助？</h1>
+      <p class="hero-lead">涵盖自动跟拍技巧、剪辑导出、攀爬手账与订阅管理。若下方未解决你的问题，直接联系开发者即可。</p>
+
+      <!-- 快速主题入口（3 张轻质卡片） -->
+      <div class="glance-grid">
+        <a class="glance-card" href="#zh-faq-shoot" style="color:inherit;">
+          <div class="glance-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <div>
+            <h3>拍摄与跟拍</h3>
+            <p>机位摆放、抱石起步锁定、先锋过滤保护员</p>
+          </div>
+        </a>
+        <a class="glance-card" href="#zh-faq-edit" style="color:inherit;">
+          <div class="glance-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          </div>
+          <div>
+            <h3>剪辑与手账</h3>
+            <p>无损恢复原片、手动重标与手账数据保留</p>
+          </div>
+        </a>
+        <a class="glance-card" href="#zh-faq-vip" style="color:inherit;">
+          <div class="glance-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M2 17l3-10 7 5 7-5 3 10H2z"/></svg>
+          </div>
+          <div>
+            <h3>VIP 与订阅</h3>
+            <p>恢复购买、管理续费与兑换码使用</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="section-heading" id="zh-faq-shoot">拍摄与智能跟拍</div>
+      <div class="faq-group">
+        <details class="faq-item" open>
+          <summary>
+            <span>如何获得最稳定的自动跟拍效果？</span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </summary>
+          <div class="faq-body">将 iPhone 固定在三脚架上，优先用 0.5x 或 1x 覆盖整条线路。抱石模式下双手抓稳起步点约 1 秒即可自动锁定目标；难度先锋模式下双脚离地并向上攀爬后自动锁定，且会自动屏蔽下方保护员与路人。</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>现场路人太多时跟错了怎么办？</span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </summary>
+          <div class="faq-body">攀岩相机保留了完整的全视野源片。进入相册播放器后，点击底部工具栏的手动跟踪功能，只需在画面中点选自己，即可重新生成精准平滑的跟随轨迹，完全不浪费精彩攀爬视频。</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>如何连接蓝牙心率带或同步苹果健康？</span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </summary>
+          <div class="faq-body">在“相机设置”中开启心率水印或“同步体能训练至苹果健康”，佩戴支持标准 BLE 心率协议的心率带/手表即可实时显示心率并叠加到成片水印中。</div>
+        </details>
+      </div>
+
+      <div class="section-heading" id="zh-faq-edit">剪辑导出与攀爬手账</div>
+      <div class="faq-group">
+        <details class="faq-item">
+          <summary>
+            <span>已经导出的成片，还能恢复成原片重新调整运镜吗？</span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </summary>
+          <div class="faq-body">可以。攀岩相机采用非破坏性剪辑，在单片播放器中长按下拉即可固化成片；对已固化的视频再次长按下拉，即可一键恢复为原始动态预览，重新调节运镜风格或裁剪起止点。</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>在相册里删除视频，会删掉我的攀爬手账记录吗？</span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </summary>
+          <div class="faq-body">不会。删除视频仅用于释放手机存储空间，你的攀爬手账、完攀金字塔、热力图与岩馆足迹都会永久保留，彼此完全解耦。</div>
+        </details>
+      </div>
+
+      <div class="section-heading" id="zh-faq-vip">VIP 会员与订阅</div>
+      <div class="faq-group">
+        <details class="faq-item">
+          <summary>
+            <span>换了新手机或重装 App，如何恢复 VIP 会员？</span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </summary>
+          <div class="faq-body">确保登录的是购买时的同一 Apple ID，打开“相机设置 → 攀岩相机 VIP”，点击页面底部的“恢复购买”即可立即同步全部会员权益。</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>如何管理或取消自动续费订阅？</span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </summary>
+          <div class="faq-body">所有订阅均由 Apple 统一管理。你可以打开 iPhone“设置 → Apple 账户 → 订阅”，找到“攀岩相机”随时修改方案或取消自动续费。</div>
+        </details>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-top">
+          <div>
+            <h3>直接联系开发者</h3>
+            <p>Bug 反馈、新岩馆收录建议或使用疑问，欢迎邮件联系（附机型与系统版本排查更快）。</p>
+          </div>
+          <span class="status-chip">24 小时内回复</span>
         </div>
-
-        <section class="section">
-          <h2>常见问题</h2>
-          <ul>
-            <li><strong>如何获得最佳自动跟拍效果？</strong> 将 iPhone 固定在三脚架上，使用 0.5x 或 1x 覆盖整面线路。抱石模式下双手抓稳起步点约 1 秒自动锁定；难度模式下离地向上攀爬后自动锁定并屏蔽下方保护员。</li>
-            <li><strong>导出的成片可以恢复为原片重新运镜吗？</strong> 可以。攀岩相机采用非破坏性剪辑，在相册播放器中长按下拉即可固化成片或一键恢复为原始动态预览。</li>
-            <li><strong>删除相册里的视频会影响攀爬手账吗？</strong> 不会。删除视频仅释放手机存储空间，您的攀爬手账打卡记录与热力图会永久保留。</li>
-            <li><strong>如何恢复购买或管理 VIP 订阅？</strong> 打开“相机设置 → 攀岩相机 VIP”点击底部“恢复购买”，或在 iPhone“设置 → Apple 账户 → 订阅”中管理续费。</li>
-          </ul>
-        </section>
-
-        <section class="section">
-          <h2>联系开发者</h2>
-          <p>如有 Bug 反馈、岩馆适配建议或隐私数据请求，请发邮件联系，我们通常会在 24 小时内回复：</p>
-          <ul>
-            <li>支持邮箱：<a href="mailto:1783387057@qq.com">1783387057@qq.com</a></li>
-            <li>隐私政策：<a href="/privacy/">https://climbcam.top/privacy/</a></li>
-            <li>App Store：<a href="https://apps.apple.com/app/id6798767414" target="_blank" rel="noopener">攀岩相机</a></li>
-          </ul>
-        </section>
-      </article>
-
-      <article data-lang="en">
-        <div class="doc-header">
-          <div class="badge">Help &amp; Feedback</div>
-          <h1>ClimbCam Support</h1>
-          <p class="doc-meta">Need help with ClimbCam or have a feature suggestion? We’re happy to help.</p>
+        <div class="contact-actions">
+          <a class="btn btn-gold" href="mailto:1783387057@qq.com?subject=攀岩相机技术支持与反馈">发送邮件</a>
+          <button class="btn btn-ghost" type="button" onclick="copyEmail('已复制邮箱：1783387057@qq.com')">复制邮箱 1783387057@qq.com</button>
         </div>
+      </div>
+    </article>
 
-        <section class="section">
-          <h2>Frequently Asked Questions</h2>
-          <ul>
-            <li><strong>How do I get the best auto-tracking results?</strong> Mount your iPhone on a tripod covering the wall with 0.5x or 1x. In Bouldering mode, hold the start holds for ~1 second to lock on; in Lead mode, climb upward off the ground to lock on while automatically ignoring the belayer.</li>
-            <li><strong>Can I revert an exported video to edit framing again?</strong> Yes. ClimbCam uses non-destructive editing — pull down in the single-video player to export or revert to the full-FOV dynamic preview anytime.</li>
-            <li><strong>Will deleting a video remove my logbook stats?</strong> No. Deleting a video only frees storage; your climbing logbook history and heatmaps remain safely preserved.</li>
-            <li><strong>How do I restore purchases or manage my VIP subscription?</strong> Go to Camera Settings → ClimbCam VIP and tap Restore Purchases, or manage subscriptions in iOS Settings → Apple Account → Subscriptions.</li>
-          </ul>
-        </section>
+    <!-- ===== English Version ===== -->
+    <article data-lang="en">
+      <div class="eyebrow"><span class="eyebrow-dot"></span>Support Center</div>
+      <h1 class="hero-title">How can we help?</h1>
+      <p class="hero-lead">Quick answers for smart tracking, non-destructive editing, your climbing logbook, and VIP subscriptions. Still stuck? Reach out directly below.</p>
 
-        <section class="section">
-          <h2>Contact Support</h2>
-          <p>For bug reports, gym requests, or privacy inquiries, email us and we typically reply within 24 hours:</p>
-          <ul>
-            <li>Email: <a href="mailto:1783387057@qq.com">1783387057@qq.com</a></li>
-            <li>Privacy Policy: <a href="/privacy/">https://climbcam.top/privacy/</a></li>
-            <li>App Store: <a href="https://apps.apple.com/app/id6798767414" target="_blank" rel="noopener">ClimbCam on App Store</a></li>
-          </ul>
-        </section>
-      </article>
-    </main>
+      <div class="glance-grid">
+        <a class="glance-card" href="#en-faq-shoot" style="color:inherit;">
+          <div class="glance-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <div>
+            <h3>Capture &amp; Tracking</h3>
+            <p>Tripod setup, Bouldering lock-on, Lead belayer filtering</p>
+          </div>
+        </a>
+        <a class="glance-card" href="#en-faq-edit" style="color:inherit;">
+          <div class="glance-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          </div>
+          <div>
+            <h3>Editing &amp; Logbook</h3>
+            <p>Revert exports, manual re-tracking, permanent logbook stats</p>
+          </div>
+        </a>
+        <a class="glance-card" href="#en-faq-vip" style="color:inherit;">
+          <div class="glance-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M2 17l3-10 7 5 7-5 3 10H2z"/></svg>
+          </div>
+          <div>
+            <h3>VIP &amp; Billing</h3>
+            <p>Restore purchases, manage renewals, offer codes</p>
+          </div>
+        </a>
+      </div>
 
-    <footer class="footer">
-      <div>© 2026 <span data-lang="zh">攀岩相机</span><span data-lang="en">ClimbCam</span> · climbcam.top</div>
+      <div class="section-heading" id="en-faq-shoot">Capture &amp; Auto-Tracking</div>
+      <div class="faq-group">
+        <details class="faq-item" open>
+          <summary>
+            <span>How do I get the smoothest auto-tracking results?</span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </summary>
+          <div class="faq-body">Mount your iPhone on a tripod using 0.5x or 1x so the entire route is visible. In Bouldering mode, hold the start holds steady for ~1 second to lock on; in Lead mode, climb upward off the ground to lock on while automatically filtering out the belayer.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>What if someone walks in front of the camera?</span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </summary>
+          <div class="faq-body">ClimbCam always keeps the full-FOV source video intact. Open the clip in the gallery player and use Manual Trace to tap yourself and regenerate a clean, smooth follow track without losing your send footage.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>How do Bluetooth heart rate and Apple Health sync work?</span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </summary>
+          <div class="faq-body">Enable Heart Rate Watermark or Apple Health Workout Sync in Camera Settings, then pair any standard BLE heart rate monitor to record live BPM overlays and log climbing workouts to Apple Health.</div>
+        </details>
+      </div>
+
+      <div class="section-heading" id="en-faq-edit">Editing &amp; Climbing Logbook</div>
+      <div class="faq-group">
+        <details class="faq-item">
+          <summary>
+            <span>Can I revert an exported video to edit framing again?</span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </summary>
+          <div class="faq-body">Yes. ClimbCam uses non-destructive editing — pull down in the single-video player to export, or pull down again on an exported video to revert back to the dynamic full-FOV preview anytime.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>Will deleting videos remove my logbook history?</span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </summary>
+          <div class="faq-body">Never. Deleting a video only frees iPhone storage; your climbing logbook entries, send pyramid, heatmaps, and gym footprints remain permanently preserved.</div>
+        </details>
+      </div>
+
+      <div class="section-heading" id="en-faq-vip">VIP &amp; Subscriptions</div>
+      <div class="faq-group">
+        <details class="faq-item">
+          <summary>
+            <span>How do I restore my VIP purchase on a new iPhone?</span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </summary>
+          <div class="faq-body">Sign in with the same Apple Account used for purchase, open Camera Settings → ClimbCam VIP, and tap “Restore Purchases” at the bottom of the screen.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>How do I manage or cancel my subscription?</span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </summary>
+          <div class="faq-body">All subscriptions are managed by Apple. Open iOS Settings → Apple Account → Subscriptions and select ClimbCam to change plans or cancel anytime.</div>
+        </details>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-top">
+          <div>
+            <h3>Contact Developer</h3>
+            <p>Have a bug report, gym addition request, or question? Email us with your iPhone model and iOS version.</p>
+          </div>
+          <span class="status-chip">Reply within 24h</span>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-gold" href="mailto:1783387057@qq.com?subject=ClimbCam%20Support">Send Email</a>
+          <button class="btn btn-ghost" type="button" onclick="copyEmail('Copied: 1783387057@qq.com')">Copy Email</button>
+        </div>
+      </div>
+    </article>
+
+    <footer class="site-footer">
+      <div>© 2026 <span data-lang="zh">攀岩相机</span><span data-lang="en">ClimbCam</span></div>
       <div class="footer-links">
-        <a href="/"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a>
-        <a href="/privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener"><span data-lang="zh">使用条款 (EULA)</span><span data-lang="en">Terms (EULA)</span></a>
+        <a href="/"><span data-lang="zh">概览</span><span data-lang="en">Overview</span></a>
+        <a href="/privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy</span></a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener"><span data-lang="zh">使用条款</span><span data-lang="en">Terms (EULA)</span></a>
       </div>
     </footer>
-  </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
     function setLang(lang) {
@@ -106,10 +291,25 @@
       document.getElementById('btn-en').classList.toggle('active', target === 'en');
       try { localStorage.setItem('climbcam_lang', target); } catch (e) {}
     }
-    (function initLang() {
+    var toastTimer = null;
+    function showToast(msg) {
+      var el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { el.classList.remove('show'); }, 2200);
+    }
+    function copyEmail(msg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText('1783387057@qq.com').then(function () { showToast(msg); });
+      } else {
+        showToast(msg);
+      }
+    }
+    (function () {
       var saved = null;
       try { saved = localStorage.getItem('climbcam_lang'); } catch (e) {}
-      var browser = (navigator.language || 'zh-CN');
+      var browser = navigator.language || 'zh-CN';
       setLang(saved || (browser.toLowerCase().startsWith('zh') ? 'zh-CN' : 'en'));
     })();
   </script>

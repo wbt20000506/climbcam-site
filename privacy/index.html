@@ -2,153 +2,305 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
   <title>隐私政策 · 攀岩相机 | ClimbCam Privacy Policy</title>
-  <meta name="description" content="攀岩相机 (ClimbCam) iOS 应用隐私政策与数据安全说明。" />
+  <meta name="description" content="攀岩相机 (ClimbCam) iOS 应用隐私政策与端侧数据安全说明。" />
   <link rel="icon" type="image/png" href="/assets/logo.png" />
   <link rel="apple-touch-icon" href="/assets/logo.png" />
   <link rel="stylesheet" href="/assets/style.css" />
 </head>
 <body>
-  <div class="container">
-    <header class="nav">
+  <header class="site-header">
+    <div class="header-inner">
       <a class="brand" href="/">
-        <img src="/assets/logo.png" alt="攀岩相机 Logo" />
+        <img src="/assets/logo.png" alt="攀岩相机" />
         <span data-lang="zh">攀岩相机</span>
         <span data-lang="en">ClimbCam</span>
       </a>
-      <div class="nav-right">
-        <nav class="nav-links">
-          <a href="/"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a>
-          <a href="/privacy/" class="active"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy</span></a>
+      <div class="header-actions">
+        <nav class="desktop-nav" aria-label="Primary">
+          <a href="/"><span data-lang="zh">概览</span><span data-lang="en">Overview</span></a>
           <a href="/support/"><span data-lang="zh">技术支持</span><span data-lang="en">Support</span></a>
+          <a href="/privacy/" class="active"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy</span></a>
         </nav>
-        <div class="lang-switch" role="group" aria-label="Language">
+        <div class="lang-toggle" role="group" aria-label="Language">
           <button class="lang-btn" id="btn-zh" onclick="setLang('zh-CN')">中文</button>
           <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
         </div>
       </div>
-    </header>
+    </div>
+    <nav class="mobile-subnav" aria-label="Mobile navigation">
+      <a href="/"><span data-lang="zh">概览</span><span data-lang="en">Overview</span></a>
+      <a href="/support/"><span data-lang="zh">技术支持</span><span data-lang="en">Support</span></a>
+      <a href="/privacy/" class="active"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy</span></a>
+    </nav>
+  </header>
 
-    <main>
-      <!-- 中文版 -->
-      <article data-lang="zh">
-        <div class="doc-header">
-          <div class="badge">隐私保护声明</div>
-          <h1>攀岩相机 隐私政策</h1>
-          <p class="doc-meta">生效日期：2026 年 12 月 6 日 · 适用应用：攀岩相机（iOS）</p>
+  <main class="page">
+    <!-- ===== 中文版 ===== -->
+    <article data-lang="zh">
+      <div class="eyebrow"><span class="eyebrow-dot"></span>隐私与安全</div>
+      <h1 class="hero-title">隐私政策</h1>
+      <p class="hero-lead">你的攀岩视频、动作轨迹与现场声音，只属于你的 iPhone。我们以端侧优先的方式设计攀岩相机，最大限度减少数据离开设备。</p>
+      <p class="hero-meta">更新与生效日期：2026 年 12 月 6 日 · 适用平台：攀岩相机 iOS</p>
+
+      <!-- 隐私一眼看懂（Apple 隐私标签风） -->
+      <div class="glance-grid">
+        <div class="glance-card">
+          <div class="glance-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <div>
+            <h3>视频 100% 本地处理</h3>
+            <p>拍摄、人体姿态识别、智能运镜与导出全部在设备本地完成，原片永不上传服务器。</p>
+          </div>
         </div>
-
-        <section class="section">
-          <h2>1. 概述与端侧隐私原则</h2>
-          <p><strong>攀岩相机</strong>非常重视您的个人隐私与数据安全。我们的核心拍摄、人体姿态识别、智能构图运镜与视频剪辑导出均在您的 iPhone 设备本地（On-Device）完成。<strong>您的原始视频、照片与现场录音绝不会被上传至任何服务器</strong>。</p>
-        </section>
-
-        <section class="section">
-          <h2>2. 系统权限与数据使用说明</h2>
-          <ul>
-            <li><strong>相机权限</strong>：仅用于实时拍摄攀岩视频及在设备本地进行人体姿态检测与自动运镜跟随，画面不会上传至网络。</li>
-            <li><strong>麦克风权限</strong>：仅在您主动开启录音时用于录制现场音频，音频随视频文件保存在您的设备本地相册中。</li>
-            <li><strong>照片图库权限</strong>：用于读取您在应用内拍摄或主动导入的攀岩视频，以及将剪辑成片、分享海报保存至系统相册。</li>
-            <li><strong>位置信息（可选）</strong>：仅在您授权使用岩馆水印、攀爬手账岩馆识别或岩馆地图功能时，用于匹配附近的攀岩馆名称与城市坐标；您随时可在 iOS 系统设置中关闭定位权限。</li>
-            <li><strong>蓝牙与 Apple 健康（HealthKit，可选）</strong>：当您主动连接蓝牙心率带或开启“同步体能训练至苹果健康”时，仅用于实时显示心率水印、或将攀岩运动记录写入 Apple Health。我们<strong>绝不会</strong>将健康或体能数据用于广告、营销或出售给任何第三方。</li>
-          </ul>
-        </section>
-
-        <section class="section">
-          <h2>3. 攀爬手账云同步与岩馆榜单（可选功能）</h2>
-          <p>当您在设置中开启“攀爬手账”或“岩馆领地争夺战”功能时，应用仅会同步必要的结构化攀爬元数据（如打卡时间戳、线路等级、完攀状态、岩馆名称与您主动设置的昵称/头像），用于跨设备备份手账与展示岩馆排行榜。</p>
-          <ul>
-            <li>云端<strong>绝不存储</strong>您的任何视频文件、照片原片或精确居家地址。</li>
-            <li>您可以随时在“相机设置”中关闭“参加岩馆领地争夺战”使记录仅自己可见，或关闭云同步功能。</li>
-          </ul>
-        </section>
-
-        <section class="section">
-          <h2>4. 订阅与内购安全</h2>
-          <p>所有 VIP 会员订阅与一次性购买均通过 Apple App Store（StoreKit）官方安全通道完成。我们不会收集、接触或存储您的任何银行卡号或 Apple ID 支付凭证。订阅管理与取消可随时在 iPhone“设置 → Apple 账户 → 订阅”中操作，详见 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 标准最终用户许可协议 (EULA)</a>。</p>
-        </section>
-
-        <section class="section">
-          <h2>5. 第三方追踪与数据共享</h2>
-          <p>攀岩相机不接入任何第三方广告追踪 SDK，不会跨应用追踪您的行为，也不会向任何第三方出售或出租您的个人数据。</p>
-        </section>
-
-        <section class="section">
-          <h2>6. 政策更新与联系我们</h2>
-          <p>如产品功能迭代涉及隐私政策调整，我们将及时在本页面更新并注明生效日期。如果您对本隐私政策有任何疑问、建议或数据删除请求，请通过以下方式联系我们：</p>
-          <ul>
-            <li>联系邮箱：<a href="mailto:1783387057@qq.com">1783387057@qq.com</a></li>
-            <li>官方网站：<a href="https://climbcam.top">https://climbcam.top</a></li>
-            <li>技术支持：<a href="https://climbcam.top/support/">https://climbcam.top/support/</a></li>
-          </ul>
-        </section>
-      </article>
-
-      <!-- English Version -->
-      <article data-lang="en">
-        <div class="doc-header">
-          <div class="badge">Privacy Statement</div>
-          <h1>ClimbCam Privacy Policy</h1>
-          <p class="doc-meta">Effective Date: December 6, 2026 · App: ClimbCam (iOS)</p>
+        <div class="glance-card">
+          <div class="glance-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <h3>零广告与跨应用追踪</h3>
+            <p>不接入第三方广告追踪 SDK，绝不出售或向第三方共享你的个人与健康数据。</p>
+          </div>
         </div>
+        <div class="glance-card">
+          <div class="glance-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          </div>
+          <div>
+            <h3>云端功能完全由你控制</h3>
+            <p>定位、心率同步、攀爬手账与岩馆榜单均为可选项，随时可在设置中一键关闭。</p>
+          </div>
+        </div>
+      </div>
 
-        <section class="section">
-          <h2>1. Overview &amp; On-Device Privacy</h2>
-          <p><strong>ClimbCam</strong> respects your privacy. Video capture, human body pose detection, smart auto-framing, and video rendering are performed entirely <strong>on-device</strong> on your iPhone. <strong>Your raw videos, photos, and audio recordings are never uploaded to our servers.</strong></p>
-        </section>
+      <!-- 章节快速跳转条 -->
+      <nav class="toc-strip" aria-label="章节导航">
+        <a class="toc-pill" href="#zh-s1">01 端侧原则</a>
+        <a class="toc-pill" href="#zh-s2">02 系统权限</a>
+        <a class="toc-pill" href="#zh-s3">03 手账与榜单</a>
+        <a class="toc-pill" href="#zh-s4">04 订阅与内购</a>
+        <a class="toc-pill" href="#zh-s5">05 数据共享</a>
+        <a class="toc-pill" href="#zh-s6">06 联系我们</a>
+      </nav>
 
-        <section class="section">
-          <h2>2. Permissions &amp; How Data Is Used</h2>
-          <ul>
-            <li><strong>Camera</strong>: Used solely to capture climbing videos and run real-time on-device body pose tracking and automatic framing.</li>
-            <li><strong>Microphone</strong>: Used only when audio recording is enabled by you; recorded audio remains stored locally inside your videos.</li>
-            <li><strong>Photo Library</strong>: Used to display your climbing clips, import videos you choose, and save exported videos or shareable report posters to your Photos library.</li>
-            <li><strong>Location (Optional)</strong>: Used only when you enable gym watermarks, automatic gym recognition for your climbing logbook, or the gym map. You can revoke access anytime in iOS Settings.</li>
-            <li><strong>Bluetooth &amp; Apple Health / HealthKit (Optional)</strong>: Used only when you pair a Bluetooth heart rate monitor or enable Apple Health workout sync to show heart rate overlays and log climbing workouts. Health data is <strong>never</strong> used for advertising, marketing, or sold to third parties.</li>
-          </ul>
-        </section>
+      <section class="prose-block" id="zh-s1">
+        <div class="prose-num">01</div>
+        <h2>概述与端侧隐私原则</h2>
+        <p><strong>攀岩相机</strong>高度重视你的个人隐私。核心拍摄、Apple Vision 人体关节点检测、软件智能构图与 Metal 视频压制导出，全部在你的 iPhone 本地（On-Device）实时运行。</p>
+        <p>我们<strong>不会</strong>将你的原始视频、现场照片、音频轨道或人体骨骼关键点序列上传至任何服务器。</p>
+      </section>
 
-        <section class="section">
-          <h2>3. Optional Cloud Logbook &amp; Gym Leaderboards</h2>
-          <p>If you enable Climbing Logbook sync or Gym Territory Leaderboards in Settings, only lightweight structured climbing metadata (timestamps, grades, send status, gym names, and your optional nickname/avatar) is synced for backup and leaderboard display.</p>
-          <ul>
-            <li>No video files, raw footage, or private home addresses are ever uploaded.</li>
-            <li>You can opt out of Gym Territory Leaderboards or disable cloud sync at any time in Camera Settings.</li>
-          </ul>
-        </section>
+      <section class="prose-block" id="zh-s2">
+        <div class="prose-num">02</div>
+        <h2>系统权限与数据用途</h2>
+        <p>攀岩相机仅在你需要使用对应功能时请求最小必要权限：</p>
+        <ul class="spec-list">
+          <li>
+            <span class="spec-label">相机权限</span>
+            <span class="spec-desc">用于实时拍摄攀岩视频并在本地完成人体姿态追踪与自动运镜跟随，画面不上传网络。</span>
+          </li>
+          <li>
+            <span class="spec-label">麦克风权限</span>
+            <span class="spec-desc">仅在你主动开启录音开关时采集现场环境音，随视频保存在设备本地相册中。</span>
+          </li>
+          <li>
+            <span class="spec-label">照片图库</span>
+            <span class="spec-desc">用于展示你拍摄或主动导入的攀岩视频，以及将剪辑成片、分享战报保存至系统相册。</span>
+          </li>
+          <li>
+            <span class="spec-label">位置信息（可选）</span>
+            <span class="spec-desc">仅用于识别当前所在攀岩馆名称、显示岩馆水印及点亮手账足迹地图；可随时在 iOS 系统设置中关闭。</span>
+          </li>
+          <li>
+            <span class="spec-label">蓝牙与 Apple 健康（可选）</span>
+            <span class="spec-desc">连接蓝牙心率带或开启“同步体能训练至苹果健康”时，仅用于渲染实时心率水印及写入 Apple Health 运动记录。健康数据<strong>绝不</strong>用于广告、画像分析或出售给任何第三方。</span>
+          </li>
+        </ul>
+      </section>
 
-        <section class="section">
-          <h2>4. Subscriptions &amp; Payments</h2>
-          <p>All VIP subscriptions and lifetime purchases are processed securely by Apple through App Store (StoreKit). We never access or store your payment credentials. Manage or cancel subscriptions anytime in iOS Settings → Apple Account → Subscriptions. Terms are governed by <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple’s Standard EULA</a>.</p>
-        </section>
+      <section class="prose-block" id="zh-s3">
+        <div class="prose-num">03</div>
+        <h2>攀爬手账云同步与岩馆榜单（可选）</h2>
+        <p>当你在设置中开启攀爬手账或参与岩馆领地争夺战时，应用仅会同步轻量的结构化攀爬记录（例如打卡时间、线路等级、完攀状态、岩馆名称，以及你主动填写的昵称与头像），用于跨设备备份与展示岩馆排行榜。</p>
+        <ul class="clean-list">
+          <li>云端<strong>绝不存储</strong>任何视频文件、照片原片或精确居家位置。</li>
+          <li>你可以随时在“相机设置”中关闭“参加岩馆领地争夺战”使记录仅自己可见，或关闭云同步功能。</li>
+          <li>如需彻底删除云端手账与个人资料，随时通过下方邮箱联系我们，我们将在核实后尽快清除。</li>
+        </ul>
+      </section>
 
-        <section class="section">
-          <h2>5. No Third-Party Ad Tracking</h2>
-          <p>ClimbCam does not include third-party advertising trackers, does not track you across other apps or websites, and never sells your personal data.</p>
-        </section>
+      <section class="prose-block" id="zh-s4">
+        <div class="prose-num">04</div>
+        <h2>订阅与内购安全</h2>
+        <p>所有攀岩相机 VIP 会员订阅与永久买断均通过 Apple App Store（StoreKit）官方安全支付体系处理。我们不会收集、接触或保存你的任何银行卡信息或 Apple ID 支付凭证。</p>
+        <p>你随时可以在 iPhone“设置 → Apple 账户 → 订阅”中管理或取消续费，相关条款适用 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 标准最终用户许可协议（EULA）</a>。</p>
+      </section>
 
-        <section class="section">
-          <h2>6. Updates &amp; Contact Us</h2>
-          <p>We may update this Privacy Policy as ClimbCam evolves, with changes posted on this page. For any privacy questions or data deletion requests, please contact us:</p>
-          <ul>
-            <li>Email: <a href="mailto:1783387057@qq.com">1783387057@qq.com</a></li>
-            <li>Website: <a href="https://climbcam.top">https://climbcam.top</a></li>
-            <li>Support: <a href="https://climbcam.top/support/">https://climbcam.top/support/</a></li>
-          </ul>
-        </section>
-      </article>
-    </main>
+      <section class="prose-block" id="zh-s5">
+        <div class="prose-num">05</div>
+        <h2>第三方追踪与数据共享</h2>
+        <p>攀岩相机不集成任何第三方广告追踪 SDK，不会跨应用或跨网站追踪你的行为，亦不会向任何第三方出售、出租或交易你的个人数据。</p>
+      </section>
 
-    <footer class="footer">
-      <div>© 2026 <span data-lang="zh">攀岩相机</span><span data-lang="en">ClimbCam</span> · climbcam.top</div>
+      <section class="prose-block" id="zh-s6">
+        <div class="prose-num">06</div>
+        <h2>政策更新与联系我们</h2>
+        <p>如产品迭代涉及隐私条款调整，我们将第一时间在本页面更新并注明新的生效日期。若你对本隐私政策有任何疑问或数据删除请求，欢迎随时联系开发者：</p>
+        <div class="contact-card">
+          <div class="contact-top">
+            <div>
+              <h3>隐私咨询与数据删除</h3>
+              <p>邮箱：1783387057@qq.com</p>
+            </div>
+            <span class="status-chip">24 小时内回复</span>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-gold" href="mailto:1783387057@qq.com?subject=攀岩相机隐私咨询">发送邮件</a>
+            <button class="btn btn-ghost" type="button" onclick="copyEmail('已复制邮箱：1783387057@qq.com')">复制邮箱</button>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <!-- ===== English Version ===== -->
+    <article data-lang="en">
+      <div class="eyebrow"><span class="eyebrow-dot"></span>Privacy &amp; Security</div>
+      <h1 class="hero-title">Privacy Policy</h1>
+      <p class="hero-lead">Your climbing videos, motion tracks, and audio belong on your iPhone. ClimbCam is designed on-device first so your footage stays private by default.</p>
+      <p class="hero-meta">Effective Date: December 6, 2026 · Platform: ClimbCam for iOS</p>
+
+      <div class="glance-grid">
+        <div class="glance-card">
+          <div class="glance-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <div>
+            <h3>100% On-Device Video</h3>
+            <p>Capture, pose detection, auto-framing, and Metal exports run locally on your iPhone. Raw videos are never uploaded.</p>
+          </div>
+        </div>
+        <div class="glance-card">
+          <div class="glance-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <h3>Zero Ad Trackers</h3>
+            <p>No third-party ad SDKs, no cross-app tracking, and your personal or health data is never sold or shared.</p>
+          </div>
+        </div>
+        <div class="glance-card">
+          <div class="glance-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          </div>
+          <div>
+            <h3>Always Your Choice</h3>
+            <p>Location, HealthKit heart rate, cloud logbook sync, and gym leaderboards are all optional and toggleable anytime.</p>
+          </div>
+        </div>
+      </div>
+
+      <nav class="toc-strip" aria-label="Sections">
+        <a class="toc-pill" href="#en-s1">01 On-Device</a>
+        <a class="toc-pill" href="#en-s2">02 Permissions</a>
+        <a class="toc-pill" href="#en-s3">03 Cloud Logbook</a>
+        <a class="toc-pill" href="#en-s4">04 Subscriptions</a>
+        <a class="toc-pill" href="#en-s5">05 Data Sharing</a>
+        <a class="toc-pill" href="#en-s6">06 Contact</a>
+      </nav>
+
+      <section class="prose-block" id="en-s1">
+        <div class="prose-num">01</div>
+        <h2>Overview &amp; On-Device Privacy</h2>
+        <p><strong>ClimbCam</strong> is built around on-device privacy. Video recording, Apple Vision body pose detection, smart auto-framing, and Metal rendering all run locally on your iPhone.</p>
+        <p>We <strong>never</strong> upload your raw videos, photos, audio tracks, or body pose data to our servers.</p>
+      </section>
+
+      <section class="prose-block" id="en-s2">
+        <div class="prose-num">02</div>
+        <h2>Permissions &amp; Data Usage</h2>
+        <p>ClimbCam requests only the minimum permissions needed for the features you choose to use:</p>
+        <ul class="spec-list">
+          <li>
+            <span class="spec-label">Camera</span>
+            <span class="spec-desc">Used solely for recording climbing videos and running real-time on-device body pose tracking and auto-framing.</span>
+          </li>
+          <li>
+            <span class="spec-label">Microphone</span>
+            <span class="spec-desc">Used only when you enable audio recording; audio stays stored locally inside your saved clips.</span>
+          </li>
+          <li>
+            <span class="spec-label">Photo Library</span>
+            <span class="spec-desc">Used to display your climbing clips, import videos you choose, and save exported videos or report posters to Photos.</span>
+          </li>
+          <li>
+            <span class="spec-label">Location (Optional)</span>
+            <span class="spec-desc">Used only to match nearby climbing gyms for gym watermarks, logbook tagging, and the gym map. Revoke anytime in iOS Settings.</span>
+          </li>
+          <li>
+            <span class="spec-label">Bluetooth &amp; HealthKit (Optional)</span>
+            <span class="spec-desc">Used only when pairing a Bluetooth heart rate strap or enabling Apple Health workout sync. Health data is <strong>never</strong> used for advertising, marketing, or sold to third parties.</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="prose-block" id="en-s3">
+        <div class="prose-num">03</div>
+        <h2>Optional Cloud Logbook &amp; Leaderboards</h2>
+        <p>If you enable Climbing Logbook sync or Gym Territory Leaderboards in Settings, only lightweight structured climbing metadata (timestamps, grades, send status, gym names, and your optional nickname/avatar) is synced for backup and leaderboard display.</p>
+        <ul class="clean-list">
+          <li>No video files, raw footage, or private home addresses are ever stored in the cloud.</li>
+          <li>You can opt out of leaderboards or turn off cloud sync anytime in Camera Settings.</li>
+          <li>To request deletion of your synced logbook data, email us below and we will process it promptly.</li>
+        </ul>
+      </section>
+
+      <section class="prose-block" id="en-s4">
+        <div class="prose-num">04</div>
+        <h2>Subscriptions &amp; Payments</h2>
+        <p>All ClimbCam VIP subscriptions and lifetime purchases are processed securely by Apple through App Store (StoreKit). We never access or store your payment credentials.</p>
+        <p>Manage or cancel subscriptions anytime in iOS Settings → Apple Account → Subscriptions. Terms are governed by <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple’s Standard EULA</a>.</p>
+      </section>
+
+      <section class="prose-block" id="en-s5">
+        <div class="prose-num">05</div>
+        <h2>No Third-Party Ad Tracking</h2>
+        <p>ClimbCam contains zero third-party advertising trackers, never tracks you across other apps or websites, and never sells or rents your personal data.</p>
+      </section>
+
+      <section class="prose-block" id="en-s6">
+        <div class="prose-num">06</div>
+        <h2>Updates &amp; Contact Us</h2>
+        <p>We may update this Privacy Policy as ClimbCam evolves, with the effective date posted at the top of this page. For any privacy inquiries or data deletion requests, reach out anytime:</p>
+        <div class="contact-card">
+          <div class="contact-top">
+            <div>
+              <h3>Privacy &amp; Data Requests</h3>
+              <p>Email: 1783387057@qq.com</p>
+            </div>
+            <span class="status-chip">Reply within 24h</span>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-gold" href="mailto:1783387057@qq.com?subject=ClimbCam%20Privacy%20Inquiry">Send Email</a>
+            <button class="btn btn-ghost" type="button" onclick="copyEmail('Copied: 1783387057@qq.com')">Copy Email</button>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <footer class="site-footer">
+      <div>© 2026 <span data-lang="zh">攀岩相机</span><span data-lang="en">ClimbCam</span></div>
       <div class="footer-links">
-        <a href="/"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a>
+        <a href="/"><span data-lang="zh">概览</span><span data-lang="en">Overview</span></a>
         <a href="/support/"><span data-lang="zh">技术支持</span><span data-lang="en">Support</span></a>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener"><span data-lang="zh">使用条款 (EULA)</span><span data-lang="en">Terms (EULA)</span></a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener"><span data-lang="zh">使用条款</span><span data-lang="en">Terms (EULA)</span></a>
       </div>
     </footer>
-  </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
     function setLang(lang) {
@@ -158,10 +310,25 @@
       document.getElementById('btn-en').classList.toggle('active', target === 'en');
       try { localStorage.setItem('climbcam_lang', target); } catch (e) {}
     }
-    (function initLang() {
+    var toastTimer = null;
+    function showToast(msg) {
+      var el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { el.classList.remove('show'); }, 2200);
+    }
+    function copyEmail(msg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText('1783387057@qq.com').then(function () { showToast(msg); });
+      } else {
+        showToast(msg);
+      }
+    }
+    (function () {
       var saved = null;
       try { saved = localStorage.getItem('climbcam_lang'); } catch (e) {}
-      var browser = (navigator.language || 'zh-CN');
+      var browser = navigator.language || 'zh-CN';
       setLang(saved || (browser.toLowerCase().startsWith('zh') ? 'zh-CN' : 'en'));
     })();
   </script>
